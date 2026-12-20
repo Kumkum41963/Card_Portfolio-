@@ -1,16 +1,45 @@
-# React + Vite
+# Kumkum's Profile Card
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive, interactive digital business card built with React and Vite. It introduces Kumkum, brings profile and contact links together, and flips to show experience details.
 
-Currently, two official plugins are available:
+## Screenshots
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+| Profile | Experience |
+| --- | --- |
+| ![Profile card showing Kumkum's introduction and links](public/screenshots/profile-card.png) | ![Experience card showing the Texas Instruments internship](public/screenshots/experience-card.png) |
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Two-sided profile card:** switch between an about section and an experience section with an animated 3D flip.
+- **Dark and light themes:** toggle themes from the avatar control; the selected theme is saved in local storage.
+- **Profile and contact links:** quick access to LinkedIn, GitHub, résumé, email, college, and portfolio.
+- **Phone contact control:** reveal the phone number and open it with the device's phone handler.
+- **Profile information popover:** open a compact panel with a link to the portfolio.
+- **Responsive, accessible interface:** adapts to narrow screens, includes keyboard focus indicators and descriptive labels, and respects reduced-motion preferences.
 
-## Expanding the ESLint configuration
+## Run locally
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+You’ll need Node.js and npm installed.
+
+```bash
+npm install
+npm run dev
+```
+
+Vite prints a local URL in the terminal when the development server is ready.
+
+## Available scripts
+
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the local development server. |
+| `npm run build` | Create a production build in `dist`. |
+| `npm run preview` | Preview the production build locally. |
+| `npm run lint` | Run ESLint. |
+
+## Customize
+
+- Update profile details and links in `src/App.jsx`.
+- Adjust layout, colors, and responsive styles in `src/App.css`.
+- Replace the avatar images in `public/` to use different light- and dark-theme artwork.
+- The screenshots displayed above are stored in `public/screenshots/`.
